@@ -67,4 +67,4 @@ PRD 最小交付的初版成品图仍在 `outputs/run01/`。按需求方后续�
 
 ## 补充：最终正式版（v5 黄昏主风格）
 
-需求方追加「以 T2 · 黄昏暖光 / 深灰金属暖木为主，保持这个风格多个角度」。最终正式版已更新为 v5 黄昏多角度系列，见本目录 `outputs/final/Sunset_*_v5_01.png`（7 张，1920×1170）；日间 v4 图保留于同级目录与 `../student-render-skill/examples/output/run08/`，用于图种覆盖与对照。汇报文件见 `../FinalPresentation/`（13 页 PPTX / PDF）。
+需求方追加「以 T2 · 黄昏暖光 / 深灰金属暖木为主，保持这个风格多个角度」。最终正式版已更新为 v5 黄昏多角度系列，见本目录 `outputs/final/Sunset_*_v5_01.png`（7 张，1920×1170）；日间 v4 图保留于同级目录与 `../student-render-skill/examples/output/run08/`，用于图种覆盖与对照。汇报文件见 `../FinalPresentation/`（9 页 PPTX / PDF）。
