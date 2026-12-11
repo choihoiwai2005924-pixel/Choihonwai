@@ -1,0 +1,54 @@
+{
+  "project": "student-render-skill",
+  "version": "v4",
+  "generation_tool": "WorkBuddy ImageGen",
+  "source_image": "examples/input/base_perspective.png",
+  "lock_list": "examples/input/lock-list.txt",
+  "output_dir": "examples/output/run05",
+  "min_long_edge": 1920,
+  "renders": [
+    {
+      "type": "Plan",
+      "raw_image": "examples/input/generated/Plan_raw.png",
+      "projection": "orthographic_top",
+      "geometry_mode": "inferred_from_single_perspective",
+      "prompt": "正俯视航拍：城市肌理填满四边，红色高架桥以桥面与桥墩俯视投影表现，深色地面为带车道线的马路，含车辆与人物俯视符号。"
+    },
+    {
+      "type": "Section",
+      "raw_image": "examples/input/generated/Section_raw.png",
+      "projection": "section_cutaway",
+      "geometry_mode": "inferred_from_single_perspective",
+      "prompt": "剖切式表现：红色高架桥保持鲜红并体现高差、桥墩与坡度，深色地面为马路，含车辆、窗户与人物；背景为真实城市环境。"
+    },
+    {
+      "type": "Elevation",
+      "raw_image": "examples/input/generated/Elevation_raw.png",
+      "projection": "orthographic_elevation",
+      "geometry_mode": "inferred_from_single_perspective",
+      "prompt": "南立面正投影：红色高架桥保持鲜红并体现高差与桥墩，深色地面为带车道线的马路，含清晰窗户、车辆与人物；背景城市环境填满。"
+    },
+    {
+      "type": "AXO",
+      "raw_image": "examples/input/generated/AXO_raw.png",
+      "projection": "parallel_axonometric",
+      "geometry_mode": "inferred_from_single_perspective",
+      "prompt": "平行轴测：红色高架桥架空有桥墩与坡度，深色地面为马路，含车辆与窗户；城市街区延伸到画面四边。"
+    },
+    {
+      "type": "Perspective",
+      "raw_image": "examples/input/generated/Perspective_raw.png",
+      "projection": "fixed_camera_perspective",
+      "geometry_mode": "source_view_locked",
+      "prompt": "固定机位真实建筑摄影：红色高架桥有离地高度、桥墩与坡度，深色地面为沥青马路，含清晰窗户、车辆与人物；城市环境填满画面四边，无留白。"
+    }
+  ],
+  "notes": [
+    "版本链：v1 初版 / v2 语义修正（红色=高架桥、深色=马路、加车辆与窗户）/ v3 真实摄影质感 / v4 城市环境填满、去留白（日间五图种）/ v5 黄昏暖光主风格多角度（最终正式版，见 run09/）。",
+    "当前只有一张透视图；Plan、Section、Elevation、AXO 含推断补全，不是严格模型导出。",
+    "T2 变化轮次见 examples/output/run08_t2/；生成原图（带平台水印）留档于 records/watermarked_originals_v3/ 与 v4/。",
+    "成品图统一裁去底部水印条，规格 1920x1170，长边仍达 1920。",
+    "输出不覆盖历史结果；复跑时修改 output_dir 或 version。",
+    "v5 主风格系列由 ImageGen 图生图直接产出，存 examples/output/run09/；本 config 仍驱动 render.py 打包日间 v4 图种输出，两版不互相覆盖。"
+  ]
+}
