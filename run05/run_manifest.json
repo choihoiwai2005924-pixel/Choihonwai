@@ -1,0 +1,71 @@
+{
+  "project": "student-render-skill",
+  "version": "v4",
+  "created_at": "2026-12-04T19:59:26+08:00",
+  "generation_tool": "WorkBuddy ImageGen",
+  "source_image": "examples/input/base_perspective.png",
+  "source_sha256": "70916fa2a0358601b33cd3ca97fa242cd3253a801eee2519fe301b79298a76d1",
+  "lock_list": "examples/input/lock-list.txt",
+  "lock_list_sha256": "2addaa980f2978b066b42edd6e7ebb35515c5f1f50394e49df2f0da9eda5495e",
+  "min_long_edge": 1920,
+  "outputs": [
+    {
+      "type": "Plan",
+      "projection": "orthographic_top",
+      "geometry_mode": "inferred_from_single_perspective",
+      "file": "Plan_v4_01.png",
+      "width": 1920,
+      "height": 1170,
+      "sha256": "06b9013aa7fe50af97cfeeb7340f790a6c3ab181448ed7412b8653ee09b84638",
+      "source_raw": "examples/input/generated/Plan_raw.png"
+    },
+    {
+      "type": "Section",
+      "projection": "section_cutaway",
+      "geometry_mode": "inferred_from_single_perspective",
+      "file": "Section_v4_01.png",
+      "width": 1920,
+      "height": 1170,
+      "sha256": "012e2ca8a19b934c14a74f5f50fef2c73b055bdc21e5355d37e2ba69768685c4",
+      "source_raw": "examples/input/generated/Section_raw.png"
+    },
+    {
+      "type": "Elevation",
+      "projection": "orthographic_elevation",
+      "geometry_mode": "inferred_from_single_perspective",
+      "file": "Elevation_v4_01.png",
+      "width": 1920,
+      "height": 1170,
+      "sha256": "58a02eeaf8fb036e6823f2e4ecf72c7802a37d56d35b90ebb9a1c4d797482444",
+      "source_raw": "examples/input/generated/Elevation_raw.png"
+    },
+    {
+      "type": "AXO",
+      "projection": "parallel_axonometric",
+      "geometry_mode": "inferred_from_single_perspective",
+      "file": "AXO_v4_01.png",
+      "width": 1920,
+      "height": 1170,
+      "sha256": "bd92a0ee3ee11657673d949d979f253500706ff3e331cc5a4978d5f9240f3d5c",
+      "source_raw": "examples/input/generated/AXO_raw.png"
+    },
+    {
+      "type": "Perspective",
+      "projection": "fixed_camera_perspective",
+      "geometry_mode": "source_view_locked",
+      "file": "Perspective_v4_01.png",
+      "width": 1920,
+      "height": 1170,
+      "sha256": "074537149ced341e96d939481e63cbc62e489b40b975e40e246c63d85e92f80b",
+      "source_raw": "examples/input/generated/Perspective_raw.png"
+    }
+  ],
+  "notes": [
+    "版本链：v1 初版 / v2 语义修正（红色=高架桥、深色=马路、加车辆与窗户）/ v3 真实摄影质感 / v4 城市环境填满、去留白（最终正式版）。",
+    "当前只有一张透视图；Plan、Section、Elevation、AXO 含推断补全，不是严格模型导出。",
+    "T2 变化轮次见 examples/output/run08_t2/；生成原图（带平台水印）留档于 records/watermarked_originals_v3/ 与 v4/。",
+    "成品图统一裁去底部水印条，规格 1920x1170，长边仍达 1920。",
+    "输出不覆盖历史结果；复跑时修改 output_dir 或 version。"
+  ],
+  "_manifest_path": "examples/output/run05/run_manifest.json"
+}
