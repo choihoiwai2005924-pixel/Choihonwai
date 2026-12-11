@@ -1,0 +1,49 @@
+{
+  "project": "空间出图渲染",
+  "version": "v1",
+  "created_at": "2026-12-04T18:03:16+08:00",
+  "generation_tool": "WorkBuddy ImageGen",
+  "source_image": "inputs\\base\\base_perspective.png",
+  "source_sha256": "70916fa2a0358601b33cd3ca97fa242cd3253a801eee2519fe301b79298a76d1",
+  "lock_list": "inputs\\lock-list.txt",
+  "lock_list_sha256": "0f95a497a263190504ad9d2fded88d37a6a705d375e8b402e237b2260a95f442",
+  "min_long_edge": 1920,
+  "outputs": [
+    {
+      "type": "Plan",
+      "projection": "orthographic_top",
+      "geometry_mode": "inferred_from_single_perspective",
+      "file": "Plan_v1_01.png",
+      "width": 1920,
+      "height": 1280,
+      "sha256": "e519e6453b57f0b462717842346889d8f18be7ed1bc1c2e27676648d42568937",
+      "source_raw": "inputs\\generated\\Plan_raw.png"
+    },
+    {
+      "type": "Section",
+      "projection": "section_cutaway",
+      "geometry_mode": "inferred_from_single_perspective",
+      "file": "Section_v1_01.png",
+      "width": 1920,
+      "height": 1280,
+      "sha256": "0b825911a096d6ab4d6d649d89bd0024966f7ff214e91fdd1afaadba31922f97",
+      "source_raw": "inputs\\generated\\Section_raw.png"
+    },
+    {
+      "type": "Perspective",
+      "projection": "fixed_camera_perspective",
+      "geometry_mode": "source_view_locked",
+      "file": "Perspective_v1_01.png",
+      "width": 1920,
+      "height": 1280,
+      "sha256": "af04dace39366f78b14dcbc5f2acc8ab19e269299b55fc2d75e414ebfbf65510",
+      "source_raw": "inputs\\generated\\Perspective_raw.png"
+    }
+  ],
+  "notes": [
+    "当前只有一张透视图，Plan 与 Section 属于推断补全，不是严格模型正投影或剖切。",
+    "人物需符合各图种投影，脚底接触对应地面。",
+    "输出不覆盖历史结果；复跑时修改 output_dir 或 version。"
+  ],
+  "_manifest_path": "E:\\vibe\\2026-12-04-17-46-10\\space-render\\outputs\\run02\\run_manifest.json"
+}

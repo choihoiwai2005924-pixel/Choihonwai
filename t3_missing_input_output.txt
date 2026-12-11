@@ -1,0 +1,2 @@
+ERROR: Source image not found: E:\vibe\2026-12-04-17-46-10\student-render-skill\tests\..\examples\input\DOES_NOT_EXIST_source_view.png
+exit_code=1
