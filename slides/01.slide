@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: 0, fontFamily: 'Source Han Sans CN, Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 12, width: '100%', background: '#1E4FA8' }} />
+  <Box style={{ height: 648, width: '100%', flexDirection: 'row', padding: '0px 64px', alignItems: 'center', gap: 56 }}>
+    <Box style={{ width: 660, flexDirection: 'column', gap: 20 }}>
+      <Text style={{ fontSize: 16, color: '#3D7BD9', letterSpacing: 3 }}>FINAL PRESENTATION · 2026</Text>
+      <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#0E3F8C', lineHeight: 1.24 }}>空间出图渲染<br />Agent Skill</Text>
+      <Text style={{ fontSize: 19, color: '#4A5568', lineHeight: 1.55 }}>Spatial View Render: From a Fixed View to<br />Verifiable Multi-View Representations</Text>
+      <Box style={{ height: 3, width: 96, background: '#1E4FA8' }} />
+      <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.7 }}>研究生课程期末汇报｜Thesis Design × AI 协作<br />汇报人：杨洋（Joe）　｜　汇报日期：2026 年 12 月 11 日</Text>
+      <Box style={{ flexDirection: 'row', gap: 12, marginTop: 8 }}>
+        <Box style={{ padding: '8px 16px', background: '#E8EFF8', borderRadius: 20 }}><Text style={{ fontSize: 16, color: '#1E4FA8' }}>技术路径 B</Text></Box>
+        <Box style={{ padding: '8px 16px', background: '#E8EFF8', borderRadius: 20 }}><Text style={{ fontSize: 16, color: '#1E4FA8' }}>可核对锚点</Text></Box>
+        <Box style={{ padding: '8px 16px', background: '#E8EFF8', borderRadius: 20 }}><Text style={{ fontSize: 16, color: '#1E4FA8' }}>真实执行证据</Text></Box>
+      </Box>
+    </Box>
+    <Box style={{ width: 420, flexDirection: 'column', gap: 12 }}>
+      <Image src="assets/cover_sunset.png" style={{ width: 420, height: 280, objectFit: 'cover', borderRadius: 10, border: '1px solid #D6DCE5' }} />
+      <Text style={{ fontSize: 15, color: '#4A5568', lineHeight: 1.5 }}>主风格：黄昏暖光 / 深灰金属 + 暖木（1920×1170 PNG）<br />输入源自需求方提供的建筑模型透视图</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 60, width: '100%', background: '#F0F5FC', flexDirection: 'row', padding: '0px 64px', alignItems: 'center', gap: 36 }}>
+    <Text style={{ fontSize: 16, color: '#0E3F8C', fontWeight: 'bold' }}>WorkBuddy ImageGen</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>B 路径：固定视图 + 生成式转绘</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>5 图种 · 1920×1170 PNG</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>锁定清单 A1–A10</Text>
+  </Box>
+</Slide>
