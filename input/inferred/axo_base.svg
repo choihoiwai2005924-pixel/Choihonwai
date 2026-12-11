@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#ffffff"/>
+<g transform="translate(200 120)">
+  <g fill="#f3ebf8" stroke="#1f1a28" stroke-width="5">
+    <path d="M300 300 L800 100 L1150 280 L650 480 Z"/>
+    <path d="M300 300 L650 480 L650 760 L300 580 Z"/>
+    <path d="M650 480 L1150 280 L1150 560 L650 760 Z"/>
+  </g>
+  <g fill="none" stroke="#1f1a28" stroke-width="3">
+    <path d="M350 325 L700 505M400 350 L750 530M450 375 L800 555M500 400 L850 580M550 425 L900 605M600 450 L950 630"/>
+    <path d="M300 400 L650 580 L1150 380M300 500 L650 680 L1150 480"/>
+    <path d="M330 580 V650M390 610 V680M450 640 V710M510 670 V740M570 700 V770M630 730 V800" />
+  </g>
+  <g fill="#7cc47c" stroke="#2f7d4f" stroke-width="3" opacity="0.8">
+    <path d="M80 640 L430 820 L650 700 L300 520 Z"/>
+    <path d="M850 760 L1150 610 L1300 690 L1000 840 Z"/>
+  </g>
+  <path d="M100 650 L430 820 Q520 860 650 780 Q780 700 900 760 L1200 610" fill="none" stroke="#d9534f" stroke-width="16" stroke-linecap="round"/>
+</g>
+<g fill="#1f1a28" font-family="Microsoft YaHei, sans-serif" font-size="28">
+  <text x="60" y="80">推断轴测底图 v1｜非模型平行投影</text>
+  <text x="60" y="940">A1 体量 / A2 柱网 / A4 红色动线 / A5 景观 / A6 平台</text>
+</g>
+</svg>

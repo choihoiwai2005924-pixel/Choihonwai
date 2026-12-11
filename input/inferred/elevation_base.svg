@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#ffffff"/>
+<g fill="none" stroke="#1f1a28" stroke-width="5">
+  <path d="M300 140 H1300 V760 H300 Z"/>
+  <path d="M300 260 H1300M300 380 H1300M300 500 H1300M300 620 H1300"/>
+  <path d="M380 140 V760M500 140 V760M620 140 V760M740 140 V760M860 140 V760M980 140 V760M1100 140 V760M1220 140 V760" stroke-width="3"/>
+  <path d="M300 760 V860M380 760 V860M460 760 V860M540 760 V860M620 760 V860M700 760 V860M780 760 V860M860 760 V860M940 760 V860M1020 760 V860M1100 760 V860M1180 760 V860M1260 760 V860" stroke-width="4"/>
+  <path d="M300 860 H1300" stroke-width="8"/>
+</g>
+<g fill="#e8eff8" stroke="#3d7bd9" stroke-width="2" opacity="0.75">
+  <rect x="320" y="160" width="100" height="80"/><rect x="440" y="160" width="100" height="80"/><rect x="560" y="160" width="100" height="80"/><rect x="680" y="160" width="100" height="80"/><rect x="800" y="160" width="100" height="80"/><rect x="920" y="160" width="100" height="80"/><rect x="1040" y="160" width="100" height="80"/><rect x="1160" y="160" width="100" height="80"/>
+  <rect x="320" y="280" width="100" height="80"/><rect x="440" y="280" width="100" height="80"/><rect x="560" y="280" width="100" height="80"/><rect x="680" y="280" width="100" height="80"/><rect x="800" y="280" width="100" height="80"/><rect x="920" y="280" width="100" height="80"/><rect x="1040" y="280" width="100" height="80"/><rect x="1160" y="280" width="100" height="80"/>
+  <rect x="320" y="400" width="100" height="80"/><rect x="440" y="400" width="100" height="80"/><rect x="560" y="400" width="100" height="80"/><rect x="680" y="400" width="100" height="80"/><rect x="800" y="400" width="100" height="80"/><rect x="920" y="400" width="100" height="80"/><rect x="1040" y="400" width="100" height="80"/><rect x="1160" y="400" width="100" height="80"/>
+  <rect x="320" y="520" width="100" height="80"/><rect x="440" y="520" width="100" height="80"/><rect x="560" y="520" width="100" height="80"/><rect x="680" y="520" width="100" height="80"/><rect x="800" y="520" width="100" height="80"/><rect x="920" y="520" width="100" height="80"/><rect x="1040" y="520" width="100" height="80"/><rect x="1160" y="520" width="100" height="80"/>
+</g>
+<path d="M200 880 H1400" stroke="#d9534f" stroke-width="14" stroke-linecap="round"/>
+<path d="M200 920 H1400" stroke="#7cc47c" stroke-width="24" stroke-linecap="round" opacity="0.6"/>
+<g fill="#1f1a28" font-family="Microsoft YaHei, sans-serif" font-size="28">
+  <text x="60" y="80">推断南立面底图 v1｜非正投影导出</text>
+  <text x="1360" y="700">A1 外轮廓 / A3 窗格</text>
+  <text x="1360" y="900">A2 架空柱 / A4 动线</text>
+</g>
+</svg>

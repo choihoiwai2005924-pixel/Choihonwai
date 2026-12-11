@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#ffffff"/>
+<g fill="none" stroke="#1f1a28" stroke-width="5">
+  <path d="M300 160 H1300 V760 H300 Z"/>
+  <path d="M300 280 H1300M300 400 H1300M300 520 H1300M300 640 H1300"/>
+  <path d="M380 160 V760M500 160 V760M620 160 V760M740 160 V760M860 160 V760M980 160 V760M1100 160 V760M1220 160 V760" stroke-width="3"/>
+  <path d="M300 760 H1300" stroke-width="8"/>
+  <path d="M330 760 V860M410 760 V860M490 760 V860M570 760 V860M650 760 V860M730 760 V860M810 760 V860M890 760 V860M970 760 V860M1050 760 V860M1130 760 V860M1210 760 V860" stroke-width="4"/>
+</g>
+<g fill="#e9f3ee" stroke="#4c9c7a" stroke-width="2" opacity="0.8">
+  <rect x="340" y="300" width="200" height="90"/>
+  <rect x="620" y="420" width="200" height="90"/>
+  <rect x="900" y="300" width="200" height="90"/>
+  <rect x="340" y="540" width="200" height="90"/>
+  <rect x="900" y="540" width="200" height="90"/>
+</g>
+<path d="M200 860 H1400" stroke="#d9534f" stroke-width="14" stroke-linecap="round"/>
+<path d="M200 900 H1400" stroke="#7cc47c" stroke-width="30" stroke-linecap="round" opacity="0.6"/>
+<g stroke="#1f1a28" stroke-width="4" fill="none">
+  <circle cx="470" cy="350" r="12"/><path d="M470 362 V410M470 375 L450 390M470 375 L490 390M470 410 L455 440M470 410 L485 440"/>
+  <circle cx="730" cy="470" r="12"/><path d="M730 482 V530M730 495 L710 510M730 495 L750 510M730 530 L715 560M730 530 L745 560"/>
+  <circle cx="1010" cy="590" r="12"/><path d="M1010 602 V650M1010 615 L990 630M1010 615 L1030 630M1010 650 L995 680M1010 650 L1025 680"/>
+</g>
+<g fill="#1f1a28" font-family="Microsoft YaHei, sans-serif" font-size="28">
+  <text x="60" y="80">推断 A-A 剖面底图 v1｜非模型剖切</text>
+  <text x="60" y="220">5F</text><text x="60" y="340">4F</text><text x="60" y="460">3F</text><text x="60" y="580">2F</text><text x="60" y="700">1F</text><text x="60" y="820">架空层</text>
+  <text x="1360" y="880">A4 红色动线 / A5 景观</text>
+</g>
+</svg>

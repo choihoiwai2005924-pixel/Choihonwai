@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<rect width="1600" height="1000" fill="#ffffff"/>
+<g stroke="#8b97a8" stroke-width="1" opacity="0.35">
+  <path d="M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600M0 900H1600"/>
+  <path d="M100 0V1000M200 0V1000M300 0V1000M400 0V1000M500 0V1000M600 0V1000M700 0V1000M800 0V1000M900 0V1000M1000 0V1000M1100 0V1000M1200 0V1000M1300 0V1000M1400 0V1000M1500 0V1000"/>
+</g>
+<g fill="none" stroke="#1f1a28" stroke-width="5">
+  <path d="M420 120 H760 V180 H1080 V120 H1260 V620 H420 Z"/>
+  <path d="M420 560 H1260"/>
+  <path d="M500 180 V560M580 180 V560M660 180 V560M740 180 V560M820 180 V560M900 180 V560M980 180 V560M1060 180 V560M1140 180 V560M1220 180 V560"/>
+  <path d="M430 560 V640M490 560 V640M550 560 V640M610 560 V640M670 560 V640M730 560 V640M790 560 V640M850 560 V640M910 560 V640M970 560 V640M1030 560 V640M1090 560 V640M1150 560 V640M1210 560 V640"/>
+</g>
+<g fill="#7cc47c" stroke="#2f7d4f" stroke-width="3" opacity="0.85">
+  <path d="M300 700 H760 L820 760 H700 L640 900 H300 Z"/>
+  <path d="M1120 660 H1340 V900 H1120 Z"/>
+</g>
+<path d="M300 650 H1000 Q1120 650 1120 540 Q1120 420 1240 420 Q1360 420 1360 540 Q1360 640 1280 660" fill="none" stroke="#d9534f" stroke-width="18" stroke-linecap="round"/>
+<g fill="#1f1a28" font-family="Microsoft YaHei, sans-serif" font-size="28">
+  <text x="60" y="80">推断平面底图 v1｜非模型导出</text>
+  <text x="470" y="690">A1 建筑轮廓</text>
+  <text x="330" y="940">A5 景观</text>
+  <text x="1180" y="940">A6 平台</text>
+  <text x="980" y="610">A4 红色动线</text>
+</g>
+</svg>
