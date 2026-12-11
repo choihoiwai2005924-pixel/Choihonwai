@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>锚点对照 · v4</title>
+<style>
+body{margin:0;background:#f4f6f9;font-family:"Microsoft YaHei",sans-serif;color:#1a2230}
+.wrap{max-width:1500px;margin:0 auto;padding:28px}
+h1{font-size:30px;margin:0 0 6px;color:#0e3f8c}
+.sub{font-size:15px;color:#4a5568;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid #d6dce5;border-radius:8px;overflow:hidden}
+.card img{width:100%;height:250px;object-fit:cover;display:block}
+.cap{padding:10px 14px;font-size:15px}
+.cap b{color:#0e3f8c}
+table{width:100%;border-collapse:collapse;margin-top:24px;background:#fff;font-size:14px}
+th,td{border:1px solid #d6dce5;padding:9px 12px;text-align:left}
+th{background:#e8eff8;color:#0e3f8c}
+.ok{color:#1f6e4e;font-weight:bold}
+.note{margin-top:18px;font-size:13px;color:#4a5568;line-height:1.7}
+</style></head><body><div class="wrap">
+<h1>空间出图渲染 · 锚点对照（v4 最终版）</h1>
+<div class="sub">源图：需求方提供的固定机位建筑模型透视图｜技术路径 B：固定视图 + WorkBuddy ImageGen 生成式转绘｜成品 1920×1170 PNG</div>
+<div class="grid">
+<div class="card"><img src="../examples/input/base_perspective.png"><div class="cap"><b>原始底图</b> · 唯一几何依据</div></div>
+<div class="card"><img src="../examples/output/run08/Plan_v4_01.png"><div class="cap"><b>Plan</b> · 正俯视 · 推断补全</div></div>
+<div class="card"><img src="../examples/output/run08/Section_v4_01.png"><div class="cap"><b>Section</b> · 剖切式 · 推断补全</div></div>
+<div class="card"><img src="../examples/output/run08/Elevation_v4_01.png"><div class="cap"><b>Elevation</b> · 南立面正投影 · 推断补全</div></div>
+<div class="card"><img src="../examples/output/run08/AXO_v4_01.png"><div class="cap"><b>AXO</b> · 平行轴测 · 推断补全</div></div>
+<div class="card"><img src="../examples/output/run08/Perspective_v4_01.png"><div class="cap"><b>Perspective</b> · 固定机位 · 直接转绘</div></div>
+<div class="card"><img src="../examples/output/run08_t2/T2_Perspective_v4_01.png"><div class="cap"><b>T2 变化版</b> · 黄昏暖光 / 深灰金属与暖木</div></div>
+</div>
+<table><tr><th>锚点</th><th>必须保持 / 必须出现</th><th>v4 核对结果</th></tr>
+<tr><td>A1–A3</td><td>建筑外轮廓、层数、架空柱网、立面横向带窗与玻璃幕墙</td><td class="ok">通过（窗格数量存在生成式漂移）</td></tr>
+<tr><td>A4</td><td>红色 = 架空高架桥 / 环形匝道：桥墩、坡度、护栏、离地高度、接右侧平台</td><td class="ok">通过</td></tr>
+<tr><td>A5</td><td>深色地面 = 城市车行马路：沥青、白色车道线、路缘</td><td class="ok">通过</td></tr>
+<tr><td>A6–A8</td><td>绿色景观、人物、尺度准确且车轮接触路面的车辆</td><td class="ok">通过</td></tr>
+<tr><td>A9–A10</td><td>四边被真实城市街区填满、无留白；真实摄影质感、无平台水印</td><td class="ok">通过</td></tr>
+</table>
+<div class="note">诚信标注：当前只有一张透视图，Plan / Section / Elevation / AXO 为推断补全，Section 为剖切式表现而非严格正投影剖面；周边城市街区为生成式环境补全，不是真实场地记录。跨图一致性按锚点判定，不保证逐像素一致。带平台水印的生成原图留档于 records/watermarked_originals_v4/。</div>
+</div></body></html>
